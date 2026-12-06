@@ -11,3 +11,4 @@ and more check releases
 updated more clients and updated incari to 1.7 
 new gaius client
 zombie port eaglercraft
+more clients added and tuff client with shaders called oldtuff
