@@ -13,3 +13,4 @@ new gaius client
 zombie port eaglercraft
 more clients added and tuff client with shaders called oldtuff
 tuff
+updated 26.3 optimswd to have mods
